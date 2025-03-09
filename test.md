@@ -1,1 +1,0 @@
-thằng nào đọc là gay
