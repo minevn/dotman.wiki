@@ -41,4 +41,24 @@ Lúc này bạn hãy mở file `config.yml` trong `/plugins/DotMan` và nhập l
 license: 'license key của bạn'
 ```
 
-## Cài đặt Database
+## Cài đặt database
+DotMan hỗ trợ 2 loại database: MySQL và SQLite.
+
+- SQLite là loại database đơn giản, gọn nhẹ, được lưu trực tiếp trên file trong thư mục `/plugins/DotMan` nên không yêu cầu bạn phải thiết lập hay cấu hình như MySQL. Đây là database mặc định được DotMan sử dụng khi cài mới, tuy nhiên sẽ rất khó quản lý và truy vấn dữ liệu khi sử dụng loại database này.
+- MySQL yêu cầu bạn cần có một server MySQL, bạn sẽ cần thiết lập IP, user, mật khẩu và tên database sử dụng vào `config.yml`. Đây là database được bọn mình khuyên dùng vì ổn định, an toàn và dễ dàng quản lý & truy vấn dữ liệu so với SQLite. Bạn có thể dùng các phần mềm như [HeidiSQL](https://www.heidisql.com/) hoặc [DataGrip](https://www.jetbrains.com/datagrip/) để quản lý.
+
+```
+database:
+  # Loại cơ sở dữ liệu
+  # Các engine hỗ trợ: h2, mysql, mariadb
+  # mặc định là h2 (lưu vào 1 file)
+  engine: h2
+  h2:
+    file: dotman
+  mysql:
+    host: localhost
+    port: 3306
+    user: 'root'
+    password: '123'
+    database: dotman
+```
