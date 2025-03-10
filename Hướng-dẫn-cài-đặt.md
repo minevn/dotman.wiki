@@ -41,7 +41,7 @@ Lúc này bạn hãy mở file `config.yml` trong `/plugins/DotMan` và nhập l
 license: 'license key của bạn'
 ```
 
-## Cài đặt database
+## Thiết lập database
 DotMan hỗ trợ 2 loại database: MySQL và SQLite.
 
 - SQLite là loại database đơn giản, gọn nhẹ, được lưu trực tiếp trên file trong thư mục `/plugins/DotMan` nên không yêu cầu bạn phải thiết lập hay cấu hình như MySQL. Đây là database mặc định được DotMan sử dụng khi cài mới, tuy nhiên sẽ rất khó quản lý và truy vấn dữ liệu khi sử dụng loại database này.
@@ -62,3 +62,21 @@ database:
     password: '123'
     database: dotman
 ```
+
+## Thiết lập API gạch thẻ
+Có thể thiết lập tại `config.yml`
+```
+# API gạch thẻ sử dụng
+provider: thesieutoc # gamebank, gachthe1s, gachthe5s
+```
+
+Dùng lệnh `/dotman reload` để reload lại plugin, sau đó config API Key tương ứng tại `/providers/<provider>.yml`.
+
+Ví dụ với thesieutoc:
+```
+api-key: 'api-key'
+api-secret: 'api-secret'
+```
+
+![image](https://github.com/user-attachments/assets/48fef7cb-42a9-4adc-98d1-fa9e2f8d6a7b)
+
