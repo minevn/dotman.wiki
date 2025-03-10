@@ -48,6 +48,7 @@ DotMan hỗ trợ 2 loại database: MySQL và SQLite.
 - MySQL yêu cầu bạn cần có một server MySQL, bạn sẽ cần thiết lập IP, user, mật khẩu và tên database sử dụng vào `config.yml`. Đây là database được bọn mình khuyên dùng vì ổn định, an toàn và dễ dàng quản lý & truy vấn dữ liệu so với SQLite. Bạn có thể dùng các phần mềm như [HeidiSQL](https://www.heidisql.com/) hoặc [DataGrip](https://www.jetbrains.com/datagrip/) để quản lý.
 
 ```
+[...]
 database:
   # Loại cơ sở dữ liệu
   # Các engine hỗ trợ: h2, mysql, mariadb
@@ -66,6 +67,7 @@ database:
 ## Thiết lập API gạch thẻ
 Có thể thiết lập tại `config.yml`
 ```
+[...]
 # API gạch thẻ sử dụng
 provider: thesieutoc # gamebank, gachthe1s, gachthe5s
 ```
