@@ -1,2 +1,0 @@
-# something
-đéo biết
