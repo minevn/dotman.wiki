@@ -9,7 +9,7 @@ DotMan cần có các thư viện/plugin sau để có thể hoạt động:
 - [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/): Plugin points được sử dụng rộng rãi tại các server tại Việt Nam.
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/): Chắc không cần giải thích nữa nhỉ.
 
-## Cài đặt môi trường
+## Thiết lập môi trường
 - Múi giờ trên server của bạn phải là UTC+7 (Asia/Ho_Chi_Minh hoặc Bangkok/Hanoi/Jakarta).
 
 Trên Ubuntu bạn có thể dùng 2 lệnh sau để thiết lập múi giờ (khuyến khích):
