@@ -69,7 +69,7 @@ Có thể thiết lập tại `config.yml`
 ```
 [...]
 # API gạch thẻ sử dụng
-provider: thesieutoc # gamebank, gachthe1s, gachthe5s
+provider: thesieutoc # gamebank, gachthe1s (premium), gachthe5s (premium)
 ```
 
 Dùng lệnh `/dotman reload` để reload lại plugin, sau đó config API Key tương ứng tại `/providers/<provider>.yml`.
