@@ -44,8 +44,8 @@ license: 'license key của bạn'
 ## Thiết lập database
 DotMan hỗ trợ 2 loại database: MySQL và SQLite.
 
-- SQLite là loại database đơn giản, gọn nhẹ, được lưu trực tiếp trên file trong thư mục `/plugins/DotMan` nên không yêu cầu bạn phải thiết lập hay cấu hình như MySQL. Đây là database mặc định được DotMan sử dụng khi cài mới, tuy nhiên sẽ rất khó quản lý và truy vấn dữ liệu khi sử dụng loại database này.
-- MySQL yêu cầu bạn cần có một server MySQL, bạn sẽ cần thiết lập IP, user, mật khẩu và tên database sử dụng vào `config.yml`. Đây là database được bọn mình khuyên dùng vì ổn định, an toàn và dễ dàng quản lý & truy vấn dữ liệu so với SQLite. Bạn có thể dùng các phần mềm như [HeidiSQL](https://www.heidisql.com/) hoặc [DataGrip](https://www.jetbrains.com/datagrip/) để quản lý.
+- SQLite: Database mặc định, đơn giản, lưu trực tiếp trên file, không cần cấu hình nhưng khó quản lý và truy vấn.
+- MySQL: Cần thiết lập server, nhưng ổn định, an toàn, dễ quản lý và truy vấn hơn. Bạn có thể dùng các phần mềm như [HeidiSQL](https://www.heidisql.com/) hoặc [DataGrip](https://www.jetbrains.com/datagrip/) để quản lý. Đây cũng là database được khuyến khích sử dụng.
 
 ```
 [...]
