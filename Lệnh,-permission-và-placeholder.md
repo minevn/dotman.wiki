@@ -22,3 +22,14 @@ Các lệnh bắt đầu bằng `/dotman` là các lệnh admin nâng cao, hãy 
 |`/dotman setadminpassword`|`/dotman setadminpass/adminpass`|Đặt hoặc đổi mật khẩu xác minh cho các lệnh nhạy cảm|`<mật khẩu mới>` hoặc `<mật khẩu cũ> <mật khẩu mới>`|dotman.admin|❌|✅|
 |`/dotman configdb`||Chuyển cấu hình API nạp thẻ và ngân hàng lên database|`<mật khẩu xác minh>`|dotman.admin|❌|✅|
 |`/dotman tracuugd`|`/dotman magiaodich`|Tra cứu thông tin qua mã giao dịch trên cổng gạch thẻ|`<mã giao dịch>`|dotman.admin|✅|✅|
+
+# Placeholder
+Placeholder có thể sử dụng để hiển thị top nạp:
+
+| Placeholder                          | Chức năng                         | Ghi chú                                                                                                           |
+|--------------------------------------|-----------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| %DOTMAN_TOP_DONATE_TOTAL_XXX_PLAYER% | Trả về tên người chơi đứng top    | XXX là thứ hạng<br>✨Premium: Thay đổi `TOP` thành `TOPWEEK` hoặc `TOPMONTH` hoặc `TOPDAY` để trả về dữ liệu top tuần/tháng/ngày |
+| %DOTMAN_TOP_DONATE_TOTAL_XXX_VALUE%  | Trả về giá trị của người chơi đó  | XXX là thứ hạng<br>✨Premium: Thay đổi `TOP` thành `TOPWEEK` hoặc `TOPMONTH` hoặc `TOPDAY` để trả về dữ liệu top tuần/tháng/ngày |
+| %DOTMAN_DATA_DONATE_TOTAL%           | Trả về số point người chơi đã nạp | Thay đổi `DATA` thành `DATAWEEK` hoặc `DATAMONTH` hoặc `DATADAY` để trả về dữ liệu top tuần/tháng/ngày                           |
+
+> Ví dụ: `%DOTMAN_TOP_DONATE_TOTAL_1_PLAYER%` sẽ trả về tên của người đứng top 1 nạp thẻ, `%DOTMAN_TOP_DONATE_TOTAL_1_VALUE%` sẽ trả về số tiền nạp của người đứng top 1
