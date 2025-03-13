@@ -4,7 +4,7 @@ Permission cho phép xem lịch sử nạp của một server cụ thể: `dotma
 
 Các lệnh bắt đầu bằng `/dotman` là các lệnh admin nâng cao, hãy dùng permission `dotman.admin` để có quyền sử dụng tất cả các lệnh này.
 
-|Lệnh|Alias|Chức năng|Cú pháp|Permission|Free|Premium ✨|
+|Lệnh|Alias|Chức năng|Cú pháp|Permission|Free|Premium|
 |--|--|--|--|--|--|--|
 |`/napthe`||Nạp thẻ|`<loại thẻ> <mệnh giá> <số seri> <mã thẻ> (nạp nhanh)`|Không yêu cầu|✅|✅|
 |`/bank`|`/chuyenkhoan`|Nạp thẻ qua ngân hàng|`<số tiền>`|Không yêu cầu|❌|✅|
