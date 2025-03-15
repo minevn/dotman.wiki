@@ -24,6 +24,7 @@ Các lệnh bắt đầu bằng `/dotman` là các lệnh admin nâng cao, hãy 
 |`/dotman tracuugd`|`/dotman magiaodich`|Tra cứu thông tin qua mã giao dịch trên cổng gạch thẻ|`<mã giao dịch>`|dotman.admin|✅|✅|
 
 # Placeholder
+
 Placeholder có thể sử dụng để hiển thị top nạp:
 
 | Placeholder                          | Chức năng                         | Ghi chú                                                                                                           |
@@ -32,7 +33,8 @@ Placeholder có thể sử dụng để hiển thị top nạp:
 | %DOTMAN_TOP_DONATE_TOTAL_XXX_VALUE%  | Trả về giá trị của người chơi đó  | XXX là thứ hạng<br>✨Premium: Thay đổi `TOP` thành `TOPWEEK` hoặc `TOPMONTH` hoặc `TOPDAY` để trả về dữ liệu top tuần/tháng/ngày |
 | %DOTMAN_DATA_DONATE_TOTAL%           | Trả về số point người chơi đã nạp | Thay đổi `DATA` thành `DATAWEEK` hoặc `DATAMONTH` hoặc `DATADAY` để trả về dữ liệu top tuần/tháng/ngày                           |
 
-**Ví dụ:** 
+**Ví dụ:**
+
 - `%DOTMAN_TOP_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOP_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 toàn thời gian.
 - `%DOTMAN_TOPWEEK_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOPWEEK_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 tuần.
 - `%DOTMAN_TOPMONTH_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOPMONTH_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 tháng.
