@@ -32,4 +32,12 @@ Placeholder có thể sử dụng để hiển thị top nạp:
 | %DOTMAN_TOP_DONATE_TOTAL_XXX_VALUE%  | Trả về giá trị của người chơi đó  | XXX là thứ hạng<br>✨Premium: Thay đổi `TOP` thành `TOPWEEK` hoặc `TOPMONTH` hoặc `TOPDAY` để trả về dữ liệu top tuần/tháng/ngày |
 | %DOTMAN_DATA_DONATE_TOTAL%           | Trả về số point người chơi đã nạp | Thay đổi `DATA` thành `DATAWEEK` hoặc `DATAMONTH` hoặc `DATADAY` để trả về dữ liệu top tuần/tháng/ngày                           |
 
-> Ví dụ: `%DOTMAN_TOP_DONATE_TOTAL_1_PLAYER%` sẽ trả về tên của người đứng top 1 nạp thẻ, `%DOTMAN_TOP_DONATE_TOTAL_1_VALUE%` sẽ trả về số tiền nạp của người đứng top 1
+**Ví dụ:** 
+- `%DOTMAN_TOP_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOP_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 toàn thời gian.
+- `%DOTMAN_TOPWEEK_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOPWEEK_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 tuần.
+- `%DOTMAN_TOPMONTH_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOPMONTH_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 tháng.
+- `%DOTMAN_TOPDAY_DONATE_TOTAL_1_PLAYER% - %DOTMAN_TOPDAY_DONATE_TOTAL_1_VALUE%` sẽ trả về tên và số tiền nạp của người chơi đứng top 1 ngày.
+- `%DOTMAN_DATA_DONATE_TOTAL%` sẽ trả về số point người chơi đã nạp toàn thời gian.
+- `%DOTMAN_DATAWEEK_DONATE_TOTAL%` sẽ trả về số point người chơi đã nạp trong tuần.
+- `%DOTMAN_DATAMONTH_DONATE_TOTAL%` sẽ trả về số point người chơi đã nạp trong tháng.
+- `%DOTMAN_DATADAY_DONATE_TOTAL%` sẽ trả về số point người chơi đã nạp trong ngày.
