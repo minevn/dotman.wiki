@@ -135,36 +135,6 @@ card-types:
 
 ---
 
-# Cơ sở dữ liệu
-
-| Engine | Mô tả |
-|--------|-------|
-| `h2` | Lưu vào file local, không cần cài thêm gì. Phù hợp cho server nhỏ |
-| `mysql` | Kết nối MySQL. Phù hợp cho hệ thống nhiều server |
-| `mariadb` | Kết nối MariaDB |
-
-**Cấu hình H2 (mặc định):**
-```yaml
-database:
-  engine: h2
-  h2:
-    file: dotman
-```
-
-**Cấu hình MySQL/MariaDB:**
-```yaml
-database:
-  engine: mysql
-  mysql:
-    host: localhost
-    port: 3306
-    user: 'root'
-    password: '123'
-    database: dotman
-```
-
----
-
 # Cài đặt khác
 
 | Thông tin | Mô tả | Mặc định |

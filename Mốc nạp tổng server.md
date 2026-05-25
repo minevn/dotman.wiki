@@ -1,5 +1,5 @@
 ## Mục lục
-- [Tổng quan](#tổng-quan)
+- [Mốc nạp tổng server](#mốc-nạp-tổng-server)
 - [Cấu hình](#cấu-hình)
 - [Bossbar tiến độ](#bossbar-tiến-độ)
 - [Loại mốc nạp](#loại-mốc-nạp)
@@ -7,7 +7,7 @@
 
 ---
 
-# Tổng quan
+# Mốc nạp tổng server
 
 Mốc nạp tổng theo dõi tổng số tiền nạp của **toàn bộ server** và trao thưởng khi đạt ngưỡng. Phù hợp cho các tính năng như server booster, tiến độ nạp cộng đồng.
 

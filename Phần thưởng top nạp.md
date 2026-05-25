@@ -1,12 +1,12 @@
 ## Mục lục
-- [Tổng quan](#tổng-quan)
+- [Phần thưởng top nạp](#phần-thưởng-top-nạp)
 - [Thời điểm trao thưởng](#thời-điểm-trao-thưởng)
 - [Cấu hình](#cấu-hình)
 - [Ví dụ](#ví-dụ)
 
 ---
 
-# Tổng quan
+# Phần thưởng top nạp
 
 Phần thưởng top nạp tự động trao cho người chơi đứng top khi kết thúc mỗi chu kỳ (ngày, tuần, tháng).
 

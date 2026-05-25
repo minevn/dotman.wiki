@@ -1,5 +1,5 @@
 ## Mục lục
-- [Tổng quan](#tổng-quan)
+- [Khung thời gian (TimeFrame)](#khung-thời-gian-timeframe)
 - [Cấu hình](#cấu-hình)
 - [Sử dụng](#sử-dụng)
   - [Placeholder API](#placeholder-api)
@@ -9,7 +9,7 @@
 
 ---
 
-# Tổng quan
+# Khung thời gian (TimeFrame)
 
 Khung thời gian (TimeFrame) cho phép định nghĩa các sự kiện có thời gian bắt đầu và kết thúc tùy chỉnh, ví dụ: Giáng sinh, Tết, Quốc khánh, ...
 

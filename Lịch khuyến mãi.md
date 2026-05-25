@@ -1,5 +1,5 @@
 ## Mục lục
-- [Tổng quan](#tổng-quan)
+- [Lịch khuyến mãi](#lịch-khuyến-mãi)
 - [Cấu hình](#cấu-hình)
 - [Tỉ lệ khuyến mãi](#tỉ-lệ-khuyến-mãi)
 - [Lưu ý](#lưu-ý)
@@ -7,7 +7,7 @@
 
 ---
 
-# Tổng quan
+# Lịch khuyến mãi
 
 DotMan cho phép lên lịch khuyến mãi tự động theo thời gian. Khi đến thời điểm khuyến mãi, người chơi sẽ nhận được nhiều point hơn khi nạp.
 

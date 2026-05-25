@@ -1,12 +1,12 @@
 ## Mục lục
-- [Tổng quan](#tổng-quan)
+- [Mốc nạp cá nhân](#mốc-nạp-cá-nhân)
 - [Cấu hình](#cấu-hình)
 - [Loại mốc nạp](#loại-mốc-nạp)
 - [Ví dụ](#ví-dụ)
 
 ---
 
-# Tổng quan
+# Mốc nạp cá nhân
 
 Mốc nạp cá nhân trao thưởng cho người chơi khi tổng số tiền họ đã nạp đạt một ngưỡng nhất định trong khoảng thời gian tương ứng.
 
