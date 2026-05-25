@@ -1,1 +1,1 @@
-🙋 Nếu bạn có thắc mắc cần được trợ giúp, hãy tham gia **[Discord](https://minevn.studio/discord)** của **MineVN Studio** để được giải đáp.
+🙋 Nếu bạn có thắc mắc cần được trợ giúp, hãy tham gia **[Discord](https://minevn.net/studio)** của **MineVN Studio** để được giải đáp.
