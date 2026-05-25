@@ -81,8 +81,10 @@ database:
     database: tên_database_của_bạn
 ```
 
+Xem thêm các cài đặt khác trong [Cấu hình chính (config.yml)](Cấu-hình-chính-(config.yml)).
+
 ---
 
 # Cấu hình cổng gạch thẻ và ngân hàng
 
-Chi tiết xem tại [[Cấu hình cổng gạch thẻ và ngân hàng]].
+Chi tiết xem tại [Cấu hình cổng gạch thẻ và ngân hàng](Cấu-hình-cổng-gạch-thẻ-và-ngân-hàng).

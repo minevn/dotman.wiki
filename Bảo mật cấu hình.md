@@ -13,9 +13,9 @@ DotMan có tính năng mã hóa và lưu cấu hình lên database, giúp hạn 
 
 1. **Kiểm tra cấu hình** - Đảm bảo đã có đầy đủ cấu hình API nạp thẻ và ngân hàng trong file config.
 
-2. **Tạo mật khẩu admin** - Dùng lệnh `/dotman adminpass <mật khẩu>`.
+2. **Tạo mật khẩu admin** - Dùng lệnh [`/dotman adminpass`](Danh-sách-lệnh-và-permission#adminpass) `<mật khẩu>`.
 
-3. **Lưu cấu hình lên database** - Dùng lệnh `/dotman configdb <mật khẩu>` để đẩy cấu hình hiện tại lên database.
+3. **Lưu cấu hình lên database** - Dùng lệnh [`/dotman configdb`](Danh-sách-lệnh-và-permission#configdb) `<mật khẩu>` để đẩy cấu hình hiện tại lên database.
 
 4. **Áp dụng** - Chạy `/dotman reload` trên tất cả server trong network, sau đó xóa các thông tin nhạy cảm khỏi file config.
 
