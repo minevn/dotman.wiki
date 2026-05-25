@@ -68,3 +68,7 @@ khuyen-mai:
   from: 02/09/2025 00:00
   to: 03/09/2025 23:59
 ```
+
+---
+
+> Xem [Config mẫu](khuyenmai.yml) để tham khảo file cấu hình đầy đủ.

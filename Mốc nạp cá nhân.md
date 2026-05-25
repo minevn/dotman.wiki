@@ -74,3 +74,7 @@ mocnap:
     - 'tell %player% Chúc mừng bạn đã đạt mốc 1 triệu tích lũy (hằng tháng)'
     - 'give %player% emerald 1'
 ```
+
+---
+
+> Xem [Config mẫu](mocnap.yml) để tham khảo file cấu hình đầy đủ.

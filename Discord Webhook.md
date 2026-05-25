@@ -113,3 +113,7 @@ discord-hooks:
 
   # Thêm các webhook cho channel khác nếu cần
 ```
+
+---
+
+> Xem [Config mẫu](discord.yml) để tham khảo file cấu hình đầy đủ.

@@ -86,3 +86,7 @@ top-ngay:
   4-10:
     - 'tell %PLAYER% Hôm qua bạn đứng thứ %RANK% top nạp thẻ.'
 ```
+
+---
+
+> Xem [Config mẫu](phanthuongtop.yml) để tham khảo file cấu hình đầy đủ.

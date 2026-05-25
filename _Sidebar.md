@@ -15,3 +15,14 @@
 # Tham khảo
 - [Lệnh & Permission](Danh-sách-lệnh-và-permission)
 - [Placeholder API](Placeholder-API)
+
+# Config mẫu
+- [config.yml](config.yml)
+- [banking.yml](banking.yml)
+- [discord.yml](discord.yml)
+- [messages.yml](messages.yml)
+- [khuyenmai.yml](khuyenmai.yml)
+- [khungthoigian.yml](khungthoigian.yml)
+- [mocnap.yml](mocnap.yml)
+- [mocnaptong.yml](mocnaptong.yml)
+- [phanthuongtop.yml](phanthuongtop.yml)

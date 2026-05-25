@@ -86,3 +86,7 @@ giang-sinh-2025:
   from: 23/12/2025 00:00
   to: 30/12/2025 23:59
 ```
+
+---
+
+> Xem [Config mẫu](khungthoigian.yml) để tham khảo file cấu hình đầy đủ.

@@ -100,3 +100,7 @@ mocnaptong:
   commands:
     - 'say Tháng này donate của server đã đạt 5 triệu!'
 ```
+
+---
+
+> Xem [Config mẫu](mocnaptong.yml) để tham khảo file cấu hình đầy đủ.

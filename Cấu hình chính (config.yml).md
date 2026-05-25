@@ -142,3 +142,7 @@ card-types:
 | `announce-charge` | Thông báo cho tất cả người chơi khi có người nạp thành công | `true` |
 | `check-update` | Tự động kiểm tra phiên bản mới | `true` |
 | `use-anvilgui` | Cho phép nhập seri và mã thẻ qua giao diện anvil | `true` |
+
+---
+
+> Xem [Config mẫu](config.yml) để tham khảo file cấu hình đầy đủ.

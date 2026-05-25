@@ -170,3 +170,7 @@ minimum-donate-commands:
 Sau khi cấu hình xong, dùng lệnh `/dotman reload` hoặc restart server để áp dụng.
 
 > Để bảo vệ thông tin đăng nhập ngân hàng khỏi bị sửa đổi trái phép, xem [Bảo mật cấu hình](Bảo-mật-cấu-hình).
+
+---
+
+> Xem [Config mẫu](banking.yml) để tham khảo file cấu hình đầy đủ.
