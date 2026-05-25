@@ -26,7 +26,7 @@ DotMan hiện hỗ trợ: **MBBANK**, **PayOS**.
 
 Đặt `type: MBBANK` và điền các thông tin sau:
 
-| Trường | Mô tả |
+| Thông tin | Mô tả |
 |--------|-------|
 | `username` | Tên đăng nhập tài khoản ngân hàng |
 | `password` | Mật khẩu tài khoản ngân hàng |
@@ -44,7 +44,7 @@ DotMan hiện hỗ trợ: **MBBANK**, **PayOS**.
 
 Điền thông tin PayOS (lấy tại **Kênh thanh toán → Thông tin kênh thanh toán** trên [my.payos.vn](https://my.payos.vn/)):
 
-| Trường | Mô tả |
+| Thông tin | Mô tả |
 |--------|-------|
 | `payos.enabled` | Bật chức năng PayOS |
 | `payos.client-id` | Client ID |

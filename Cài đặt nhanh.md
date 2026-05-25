@@ -21,7 +21,7 @@
 
 ## Plugin cần thiết
 
-DotMan yêu cầu các plugin sau:
+DotMan yêu cầu các plugin sau để hoạt động:
 
 - [MineVNLib](https://github.com/minevn/minevn-library/releases)
 - [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/)
@@ -32,7 +32,7 @@ DotMan yêu cầu các plugin sau:
 # Cài đặt DotMan
 
 1. Cài đặt như plugin thông thường và khởi động server.
-2. Lần đầu khởi động sẽ báo lỗi thiếu license key — lấy key tại Discord MineVN Studio bằng lệnh `/license list` của bot **@MineVN Studio**.
+2. Lần đầu khởi động sẽ báo lỗi thiếu license key - lấy key tại Discord MineVN Studio bằng lệnh `/license list` của bot **@MineVN Studio**.
 3. Điền license key vào `config.yml` rồi restart server:
 
 ```yaml
