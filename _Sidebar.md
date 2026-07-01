@@ -29,8 +29,8 @@
 
 # 🅱️Beta 26.4
 - [banking.yml](beta-26.4-banking.yml)
-- [providers/thesieure.yml](beta-26.4-providers-thesieure.yml)
-- [providers/banking/mbbank.yml](beta-26.4-providers-banking-mbbank.yml)
-- [providers/banking/payment-service.yml](beta-26.4-providers-banking-payment-service.yml)
-- [providers/banking/payos.yml](beta-26.4-providers-banking-payos.yml)
-- [providers/banking/sepay.yml](beta-26.4-providers-banking-sepay.yml)
+- [providers/thesieure.yml](beta-26.4-thesieure.yml)
+- [providers/banking/mbbank.yml](beta-26.4-mbbank.yml)
+- [providers/banking/payment-service.yml](beta-26.4-payment-service.yml)
+- [providers/banking/payos.yml](beta-26.4-payos.yml)
+- [providers/banking/sepay.yml](beta-26.4-sepay.yml)
