@@ -29,7 +29,7 @@ Wiki hướng dẫn setup và sử dụng DotMan
 - [mocnaptong.yml](mocnaptong.yml)
 - [phanthuongtop.yml](phanthuongtop.yml)
 
-# 🅱️ Beta 26.4
+# 🅱️Beta 26.4
 - [banking.yml](beta-26.4-banking.yml)
 - [providers/thesieure.yml](beta-26.4-providers-thesieure.yml)
 - [providers/banking/mbbank.yml](beta-26.4-providers-banking-mbbank.yml)
