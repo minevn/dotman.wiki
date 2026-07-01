@@ -29,10 +29,10 @@ Wiki hướng dẫn setup và sử dụng DotMan
 - [mocnaptong.yml](mocnaptong.yml)
 - [phanthuongtop.yml](phanthuongtop.yml)
 
-# Beta 26.4
-- [banking.yml](resources/beta/banking.yml)
-- [providers/thesieure.yml](resources/beta/providers/thesieure.yml)
-- [providers/banking/mbbank.yml](resources/beta/providers/banking/mbbank.yml)
-- [providers/banking/payment-service.yml](resources/beta/providers/banking/payment-service.yml)
-- [providers/banking/payos.yml](resources/beta/providers/banking/payos.yml)
-- [providers/banking/sepay.yml](resources/beta/providers/banking/sepay.yml)
+# 🅱️ Beta 26.4
+- [banking.yml](beta-26.4-banking.yml)
+- [providers/thesieure.yml](beta-26.4-providers-thesieure.yml)
+- [providers/banking/mbbank.yml](beta-26.4-providers-banking-mbbank.yml)
+- [providers/banking/payment-service.yml](beta-26.4-providers-banking-payment-service.yml)
+- [providers/banking/payos.yml](beta-26.4-providers-banking-payos.yml)
+- [providers/banking/sepay.yml](beta-26.4-providers-banking-sepay.yml)
