@@ -2,6 +2,8 @@ Từ phiên bản beta-26.4, cấu trúc config ngân hàng đã được thay �
 
 banking.yml v1 hiện tại sẽ tiếp tục hoạt động trên phiên bản beta-26.4 phòng trường hợp bạn chưa thể cập nhật sang cấu trúc config mới.
 
+Để chuyển sang cấu trúc mới, bạn cần xóa bỏ file banking.yml cũ và restart server để plugin tự tạo file banking.yml mới với cấu trúc v2. Sau đó, bạn cần copy lại các thiết lập ngân hàng từ banking.yml cũ sang các file config riêng của từng provider trong thư mục providers/banking.
+
 ## banking.yml v1
 
 ```yaml

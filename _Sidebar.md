@@ -27,7 +27,7 @@
 - [mocnaptong.yml](mocnaptong.yml)
 - [phanthuongtop.yml](phanthuongtop.yml)
 
-# 🅱️Beta 26.4
+# 🅱️eta 26.4
 - [config.yml](beta-26.4-config.yml)
 - [banking.yml](beta-26.4-banking.yml)
 - [providers/thesieure.yml](beta-26.4-thesieure.yml)
